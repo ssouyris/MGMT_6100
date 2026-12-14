@@ -909,11 +909,11 @@ Today: <span class="math inline">\(\chi^2\)</span> (categorical), <span class="m
      needs Gamma(3/2) = 0.8862, which drew it at 2/3 of its height. The
      y-axis tops at 0.26 in place of 0.22, so the nu = 3 peak (0.242)
      shows. -->
-<div id="5da7b47b" class="cell" data-execution_count="1">
+<div id="9b489c0d" class="cell" data-execution_count="1">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-2-output-1.png" class="quarto-figure quarto-figure-center" alt="Three chi-square density curves for x from 0 to 20. Blue, nu = 1, falls steeply from the top of the axis near zero and decays. Red, nu = 3, rises to a peak of 0.24 at x = 1 and decays. Green, nu = 8, is low near zero, peaks near 0.1 at x = 6, and has a long right tail." width="451" height="336"></p>
+<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-2-output-1.png" class="quarto-figure quarto-figure-center" alt="Three chi-square density curves for x from 0 to 20. Blue, nu = 1, falls steeply from the top of the axis near zero and decays. Red, nu = 3, rises to a peak of 0.24 at x = 1 and decays. Green, nu = 8, is low near zero, peaks near 0.1 at x = 6, and has a long right tail." width="750" height="559"></p>
 </figure>
 </div>
 </div>
@@ -1768,11 +1768,11 @@ t = \frac{\bar{x}_1 - \bar{x}_2}{s_p\sqrt{1/n_1+1/n_2}}
      medians the Wage data do not give (medians 72, 92, 100, 112, 133;
      upper whiskers 175 to 275). These are the data's, whiskers at 1.5
      IQR; the points beyond them are not drawn, as in the Beamer. -->
-<div id="19e8cd0d" class="cell" data-execution_count="2">
+<div id="0f7fbc59" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-3-output-1.png" class="quarto-figure quarto-figure-center" alt="Five vertical box plots of annual wage in thousands of dollars by education level. From less than high school to advanced degree the medians rise from 81 to 94, 105, 119 and 142 thousand, the boxes shift up and widen, and the upper whiskers lengthen from 131 to 227 thousand." width="451" height="373"></p>
+<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-3-output-1.png" class="quarto-figure quarto-figure-center" alt="Five vertical box plots of annual wage in thousands of dollars by education level. From less than high school to advanced degree the medians rise from 81 to 94, 105, 119 and 142 thousand, the boxes shift up and widen, and the upper whiskers lengthen from 131 to 227 thousand." width="752" height="622"></p>
 </figure>
 </div>
 </div>
@@ -1879,11 +1879,11 @@ P(\geq\!1\;\text{false rejection}) = 1 - 0.95^{10} \approx 40\%
 <!-- .smaller: "Wages & the Log Fix" ran 201px into the footline with .compact. -->
 <div class="columns">
 <div class="column" style="width:53%;">
-<div id="85ca2c65" class="cell" data-execution_count="3">
+<div id="583de107" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-4-output-1.png" class="quarto-figure quarto-figure-center" alt="Two normal Q-Q plots side by side, sixteen points each, with a dashed 45-degree reference line. Left, titled log(wage): near-normal, the blue points lie on the line from -1.8 to 1.8. Right, titled raw wage: right-skewed, the red points start just above the line at the left and bend upward away from it, reaching a sample quantile of 3.6 at a theoretical quantile of 1.8." width="499" height="364"></p>
+<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-4-output-1.png" class="quarto-figure quarto-figure-center" alt="Two normal Q-Q plots side by side, sixteen points each, with a dashed 45-degree reference line. Left, titled log(wage): near-normal, the blue points lie on the line from -1.8 to 1.8. Right, titled raw wage: right-skewed, the red points start just above the line at the left and bend upward away from it, reaching a sample quantile of 3.6 at a theoretical quantile of 1.8." width="829" height="607"></p>
 </figure>
 </div>
 </div>
@@ -2073,7 +2073,7 @@ Education explains <strong>23.5%</strong> of wage variance. Statistically overwh
      .smaller; at .smaller its code sets near 12px, below the 17px the theme
      chose for the back of the room, so the listing is split instead and
      both halves stay at full size. -->
-<p><a href="https://colab.research.google.com/drive/1gMB-gtmphiQAKS6JXsUhcsYJ2fd3BIDM?usp=sharing">One-Way ANOVA: ISLR Wage Data.ipynb</a></p>
+<p><a href="https://colab.research.google.com/drive/1x__fk_URle-uB3G_gxRaQ5AXYrqVd8FS?usp=sharing">One-Way ANOVA: ISLR Wage Data.ipynb</a></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5" data-code-fold="false"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np, pandas <span class="im">as</span> pd</span>
 <span id="cb5-2"><a href="" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.stats <span class="im">import</span> f_oneway, levene</span>
 <span id="cb5-3"><a href="" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> statsmodels.stats.multicomp <span class="im">import</span> pairwise_tukeyhsd</span>
@@ -2358,7 +2358,7 @@ Department explains <strong>only 1.1%</strong> of review-score variance.</p>
      fit, but at .smaller its code sets near 12px, below the 17px the theme
      chose for the back of the room, so the listing is split instead and
      both halves stay at full size. -->
-<p><a href="https://colab.research.google.com/drive/1YBmUECj1_tBBm2oCoO1ealSrceLrE3L1?usp=sharing">Big-Data ANOVA: Olist.ipynb</a></p>
+<p><a href="https://colab.research.google.com/drive/1egst6owpGjFwpBY1Dq00nwrvk8shJOqT?usp=sharing">Big-Data ANOVA: Olist.ipynb</a></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7" data-code-fold="false"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> opendatasets <span class="im">as</span> od, numpy <span class="im">as</span> np, pandas <span class="im">as</span> pd</span>
 <span id="cb7-2"><a href="" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.stats <span class="im">import</span> f_oneway</span>
 <span id="cb7-3"><a href="" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> statsmodels.stats.multicomp <span class="im">import</span> pairwise_tukeyhsd</span>
@@ -2680,11 +2680,11 @@ Department explains <strong>only 1.1%</strong> of review-score variance.</p>
      the two management means, 70.0 and 68.3, are nearly equal where the
      table finds management significant. The example's own cell means
      are not in the deck. -->
-<div id="14fe3983" class="cell" data-execution_count="4">
+<div id="0dc245ee" class="cell" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-5-output-1.png" alt="Interaction plot of mean performance, from 50 to 90, against training method. Autocratic, blue squares: 80 in-class, 60 online with exam, 70 online without exam. Laissez-faire, red circles: 65, 82 and 58. The two lines cross." width="470" height="363"></p>
+<p><img data-src="5_Chi-Square_Tests_ANOVA_files/figure-revealjs/cell-5-output-1.png" alt="Interaction plot of mean performance, from 50 to 90, against training method. Autocratic, blue squares: 80 in-class, 60 online with exam, 70 online without exam. Laissez-faire, red circles: 65, 82 and 58. The two lines cross." width="783" height="606"></p>
 <figcaption>Illustrative cell means.</figcaption>
 </figure>
 </div>
@@ -2711,7 +2711,7 @@ Department explains <strong>only 1.1%</strong> of review-score variance.</p>
 </div></div>
 </section>
 <section id="two-way-anova-two-way-anova.ipynb" class="slide level2">
-<h2>Two-Way ANOVA <a href="https://colab.research.google.com/drive/1Qa7wffWMo1FnpcvNGYTgDL7k7zahjRTe?usp=sharing" class="title-link">Two-Way ANOVA.ipynb</a></h2>
+<h2>Two-Way ANOVA <a href="https://colab.research.google.com/drive/1Rm_CE-AFlReIw8XGmiM8WLWXU56JnjLD?usp=sharing" class="title-link">Two-Way ANOVA.ipynb</a></h2>
 <!-- Split: the listing ran 102px into the footline. .smaller made it
      fit, but at .smaller its code sets near 12px, below the 17px the theme
      chose for the back of the room, so the listing is split instead and
